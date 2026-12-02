@@ -1,0 +1,27 @@
+{
+  "id": "/bibong-viewer/",
+  "name": "면회 예약 어플 열람용",
+  "short_name": "면회예약 열람용",
+  "description": "모바일 전용 주간 면회·외출·외박 예약 열람용 앱",
+  "start_url": "/bibong-viewer/",
+  "scope": "/bibong-viewer/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f57878",
+  "theme_color": "#546840",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
